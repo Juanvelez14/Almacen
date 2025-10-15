@@ -1,0 +1,15 @@
+import { useState } from "react";
+import Login from "./pages/Login";
+import Dashboard from "./pages/Dashboard";
+
+function App() {
+  const [user, setUser] = useState<any>(null);
+
+  return user ? (
+    <Dashboard user={user} />
+  ) : (
+    <Login onLogin={setUser} />
+  );
+}
+
+export default App;
